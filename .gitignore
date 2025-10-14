@@ -1,0 +1,15 @@
+# Ignore build and system files
+*.exe
+*.obj
+*.pdb
+*.log
+
+# IDE folders
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+
+# OS files
+.DS_Store
+Thumbs.db
